@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hosting Gratuit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Bun venit pe site-ul meu!</h1>
+        <p>Acesta este un site hostat gratuit.</p>
+    </header>
+
+    <section class="content">
+        <h2>Despre mine</h2>
+        <p>Sunt un creator care învață să facă site-uri gratuite.</p>
+
+        <h2>Servicii</h2>
+        <ul>
+            <li>Design web</li>
+            <li>Hosting gratuit</li>
+            <li>Ajutor tehnic</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>© 2025 Site Gratuit Creat cu Ajutorul ChatGPT</p>
+    </footer>
+</body>
+</html>
